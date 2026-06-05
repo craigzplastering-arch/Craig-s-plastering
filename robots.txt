@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /private/
+
+Sitemap: https://faded201.github.io/Craig-s-plastering/sitemap.xml
+
+# Allow fast crawling for SEO
+Crawl-delay: 1
+Request-rate: 10/1m
