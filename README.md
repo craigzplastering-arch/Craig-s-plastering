@@ -1,6 +1,6 @@
-# Craig's Plastering & Plumbing Specialists
+# Craig's Plastering Services Townsville 
 
-Professional plastering and plumbing services in Townsville, Queensland and surrounding areas.
+Professional plastering services in Townsville, Queensland and surrounding areas.
 
 ## 🌐 Website
 
@@ -29,7 +29,7 @@ Your website is live and available at:
 
 - **Responsive Design**: Works perfectly on desktop, tablet, and mobile
 - **Professional Branding**: Modern color scheme (Teal & Gold)
-- **Service Details**: Clear presentation of plastering and plumbing services
+- **Service Details**: Clear presentation of plastering services
 - **Contact Options**: Email, phone, Facebook, and WhatsApp links
 - **Trust Indicators**: Quick access to reliability information
 - **Testimonials**: Customer reviews and ratings
@@ -38,16 +38,13 @@ Your website is live and available at:
 ## 🛠️ Services Offered
 
 ### Plastering Services
-- Interior & exterior plastering
-- Rendering & resurfacing
+- Interior plastering
+- Small repairs
+- cracked ceilings
+- holes in walls
 - Decorative finishes
-- Residential & commercial projects
+- Residential projects
 
-### Plumbing Services
-- General plumbing repairs
-- Installation & maintenance
-- Emergency callouts
-- Professional diagnostics
 
 ## 📍 Service Areas
 
@@ -59,7 +56,7 @@ Your website is live and available at:
 
 - **Website**: faded201.github.io/Craig-s-plastering
 - **Facebook**: Link available on website
-- **Phone**: Available via WhatsApp button
+- **Phone**: 0413942534
 - **Email**: Contact form on website
 
 ## 🔧 How to Update the Website
