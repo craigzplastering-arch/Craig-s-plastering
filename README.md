@@ -5,7 +5,7 @@ Professional plastering and plumbing services in Townsville, Queensland and surr
 ## 🌐 Website
 
 Your website is live and available at:
-- **GitHub Pages**: [craigs-plastering-serves.github.io/Craigs-plastering.git](https://craigs-plastering-service.github.io/Craig-s-plastering.git)
+- **GitHub Pages**: [craigs-plastering-serves/github.io/Craigs-plastering.git](https://craigs-plastering-service/github.io/Craig-s-plastering.git)
 
 ## 📋 What's Included
 
